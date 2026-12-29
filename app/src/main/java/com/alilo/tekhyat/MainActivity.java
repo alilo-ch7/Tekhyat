@@ -33,8 +33,8 @@ public class MainActivity extends Activity {
 
         assetLoader = new WebViewAssetLoader.Builder()
                 .addPathHandler(
-                        "/game/",
-                        new WebViewAssetLoader.AssetsPathHandler(this, "game")
+                        "/",
+                        new WebViewAssetLoader.AssetsPathHandler(this)
                 )
                 .build();
 
