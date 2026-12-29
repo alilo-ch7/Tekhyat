@@ -18,7 +18,7 @@ public class MainActivity extends Activity {
     private WebViewAssetLoader assetLoader;
 
     private static final String GAME_URL =
-            "https://appassets.androidplatform.net/game/index.html";
+            "https://appassets.androidplatform.net/game/index.html?phone";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
