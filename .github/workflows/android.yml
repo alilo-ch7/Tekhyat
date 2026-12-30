@@ -44,6 +44,14 @@ jobs:
           mkdir -p app/src/main/assets
           cp -a game app/src/main/assets/game
 
+      - name: Apply Khayet Hna Android branding
+        run: |
+          node scripts/android-branding.cjs
+
+      - name: Apply Android garage improvements
+        run: |
+          node scripts/android-garage.cjs
+
       - name: Set Android starting balance
         run: |
           node <<'NODE'
