@@ -42,6 +42,7 @@ jobs:
       - name: Copy game into Android assets
         run: |
           mkdir -p app/src/main/assets
+          rm -rf app/src/main/assets/game
           cp -a game app/src/main/assets/game
 
       - name: Apply Khayet Hna Android branding
